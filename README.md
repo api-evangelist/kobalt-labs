@@ -64,23 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kobalt Labs is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Kobalt Labs is a Y Combinator-backed company building an AI-native risk and compliance operating system for banks, credit unions, fintechs and enterprises. Its platform analyzes documents such as SOC reports, assesses risk and automates compliance workflows across third-party risk management, fintech partner due diligence for sponsor banks, marketing compliance review, policy management and ERM, and contract management.
 
-**Areas:** Company
+**Areas:** Company · Compliance · Risk Management · Third-Party Risk Management · Financial Services · Fintech · Artificial Intelligence · RegTech
 
 ## Kobalt Labs on APIs.io
 
 Everything profiled for Kobalt Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kobalt-labs/](https://apis.io/providers/kobalt-labs/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kobalt Labs Authentication](https://apis.io/security/kobalt-labs/kobalt-labs-authentication/)
+- [Kobalt Labs Domain Security](https://apis.io/security/kobalt-labs/kobalt-labs-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Kobalt Labs Scopes](https://apis.io/scopes/kobalt-labs/kobalt-labs-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kobalt Labs Plans Pricing](https://apis.io/plans/kobalt-labs/kobalt-labs-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Kobalt Labs Rate Limits](https://apis.io/rate-limits/kobalt-labs/kobalt-labs-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.kobaltlabs.com/)
+- [Blog](https://medium.com/kobalt-labs-tech-blog)
+- [Terms of service](https://app.kobaltlabs.com/tos)
+- [Privacy policy](https://app.kobaltlabs.com/privacy)
+- [GitHub](https://github.com/kobalt-labs)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/kobalt-labs/](https://apis.io/providers/kobalt-labs/).
+**Kin Score 17.9** — emerging · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 50.0 |
+| Contract quality | 0.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 14.0 |
+| Access clarity | 27.7 |
+
+**Agent readiness 24.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 27.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kobalt-labs/](https://apis.io/providers/kobalt-labs/).
 
 ## How this profile is made
 
